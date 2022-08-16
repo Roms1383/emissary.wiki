@@ -5,6 +5,7 @@ Welcome to the emissary wiki!
 release should be improved, currently it is as follow :
 - merge e.g. pull request
 - bump version in package*.json, e.g. : `npm version patch`
+- amend commit message with proper formatting
 - create a release with tag in Github UI
   > at this stage, release contain repo files
 - wait for the Publish workflow to package the files
